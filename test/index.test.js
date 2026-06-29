@@ -20,7 +20,7 @@ test('bad docs fail with recommendations', () => {
 });
 
 test('warnings catch audit log rough edges', () => {
-  const report = auditAuditLogDocs('Large CSV export with customer email token.', { minScore: 1 });
+  const report = auditAuditLogDocs('Audit log with deleted admin email token.', { minScore: 1 });
   assert.ok(report.warnings.length >= 2);
 });
 
